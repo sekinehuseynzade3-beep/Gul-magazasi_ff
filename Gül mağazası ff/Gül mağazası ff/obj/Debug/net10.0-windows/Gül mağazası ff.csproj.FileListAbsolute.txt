@@ -1,0 +1,18 @@
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\bin\Debug\net10.0-windows\Gül mağazası ff.exe
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\bin\Debug\net10.0-windows\Gül mağazası ff.deps.json
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\bin\Debug\net10.0-windows\Gül mağazası ff.runtimeconfig.json
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\bin\Debug\net10.0-windows\Gül mağazası ff.dll
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\bin\Debug\net10.0-windows\Gül mağazası ff.pdb
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül_mağazası_ff.Form1.resources
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül_mağazası_ff.Properties.Resources.resources
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.AssemblyInfo.cs
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.dll
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\refint\Gül mağazası ff.dll
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.pdb
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\Gül mağazası ff.genruntimeconfig.cache
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\ref\Gül mağazası ff.dll
+C:\Users\User\OneDrive\Sənədlər\gul magazasi\Gül mağazası ff\Gül mağazası ff\obj\Debug\net10.0-windows\G_l ma_a.7D7F08B4.Up2Date
